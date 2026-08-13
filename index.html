@@ -1,0 +1,763 @@
+<!doctype html>
+<html
+  lang="en"
+  class="scroll-smooth scroll-pt-[74px] motion-reduce:scroll-auto [-webkit-text-size-adjust:100%]"
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AI Product Engineer | Build Assignment | Troopod</title>
+    <meta
+      name="description"
+      content="AI Product Engineer at Troopod. The role, and the build assignment."
+    />
+    <meta name="robots" content="noindex" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        /* ---------- palette ---------- */
+        --color-ink: #0b0a0e;
+        --color-ink-2: #141219;
+        --color-ink-3: #1c1926;
+        --color-paper: #f5f4f8;
+        --color-paper-2: #ebe9f2;
+        --color-purple: #6b38fb;
+        --color-purple-lt: #8c67ff;
+        --color-purple-hi: #c6aeff;
+        --color-deep: #4b1b96;
+        --color-teal: #20c4b3;
+        --color-mute: #a29eb4;
+        --color-mute-d: #5d5870;
+        --color-line: rgba(255, 255, 255, 0.11);
+        --color-line-d: rgba(11, 10, 14, 0.12);
+        --color-lede: #cfcbdd;
+        --color-prose: #c6c2d6;
+        --color-cell: #b6b1c7;
+        --color-grip: #565073;
+
+        /* ---------- type ---------- */
+        --font-sans: "Montserrat", system-ui, sans-serif;
+        --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+
+        /* ---------- layout ---------- */
+        --container-page: 1080px;
+
+        /* Page gutter. Not a utility namespace, so it is used as px-(--pad). */
+        --pad: clamp(20px, 5vw, 80px);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-ink text-paper font-sans text-[16px] leading-[1.62] antialiased"
+  >
+    <header
+      class="sticky top-0 z-50 bg-ink/[0.82] backdrop-blur-[14px] border-b border-line"
+    >
+      <div
+        class="mx-auto max-w-page px-(--pad) flex items-center justify-between gap-4 h-[62px] max-[560px]:h-14"
+      >
+        <a
+          class="inline-flex items-center gap-[10px] font-extrabold tracking-[-0.02em] text-[17px] no-underline min-h-11 focus-visible:outline-2 focus-visible:outline-purple-lt focus-visible:outline-offset-[3px] focus-visible:rounded-[3px]"
+          href="#top"
+          >Troopod</a
+        >
+        <span
+          class="font-mono text-[11px] tracking-[0.14em] uppercase text-mute max-[560px]:text-[10px] max-[360px]:hidden"
+          >Build Assignment</span
+        >
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <div
+        class="relative overflow-hidden pt-[clamp(64px,11vw,132px)] pb-[clamp(52px,8vw,96px)] max-[560px]:pt-[clamp(48px,11vw,132px)] before:content-[''] before:absolute before:[inset:-40%_0_auto_-10%] before:h-[120%] before:pointer-events-none before:bg-[image:radial-gradient(58%_50%_at_22%_26%,rgba(107,56,251,0.3)_0%,transparent_68%),radial-gradient(46%_42%_at_82%_4%,rgba(32,196,179,0.14)_0%,transparent_70%)]"
+      >
+        <div class="mx-auto max-w-page px-(--pad) relative">
+          <p
+            class="font-mono text-[11px] font-medium tracking-[0.18em] uppercase text-purple-lt"
+          >
+            We're hiring
+          </p>
+          <h1
+            class="text-[clamp(34px,7.4vw,76px)] font-black tracking-[-0.028em] leading-[1.05] mt-[18px] max-w-[15ch]"
+          >
+            <em class="not-italic text-purple-lt">AI</em> Product Engineer
+          </h1>
+          <p
+            class="mt-[22px] max-w-[56ch] text-[clamp(16px,1.7vw,19px)] text-lede"
+          >
+            You own client projects end to end: spec, build, QA, deploy. No team
+            to manage, no tickets to wait on. Our AI agents take the volume
+            work, so you run several projects at once.
+          </p>
+          <div class="flex flex-wrap gap-2 mt-[30px] max-[560px]:gap-[7px]">
+            <span
+              class="font-mono text-[11px] tracking-[0.08em] uppercase px-[13px] py-[7px] border border-line rounded-full text-mute max-[560px]:px-3 max-[560px]:py-2"
+              >Shopify &amp; web</span
+            >
+            <span
+              class="font-mono text-[11px] tracking-[0.08em] uppercase px-[13px] py-[7px] border border-line rounded-full text-mute max-[560px]:px-3 max-[560px]:py-2"
+              >Portfolio over years</span
+            >
+            <span
+              class="font-mono text-[11px] tracking-[0.08em] uppercase px-[13px] py-[7px] border border-line rounded-full text-mute max-[560px]:px-3 max-[560px]:py-2"
+              >Meaningful ESOPs</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- ROLE -->
+      <div class="py-[clamp(46px,7vw,84px)] border-t border-line">
+        <div
+          class="mx-auto max-w-page px-(--pad) rv opacity-0 translate-y-[14px] transition-[opacity,translate] duration-600 ease-[ease] [&.in]:opacity-100 [&.in]:translate-y-0 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none"
+        >
+          <p
+            class="font-mono text-[11px] font-medium tracking-[0.18em] uppercase text-purple-lt"
+          >
+            Who we are
+          </p>
+          <h2
+            class="text-[clamp(25px,3.6vw,38px)] font-extrabold tracking-[-0.028em] leading-[1.05] mt-[14px]"
+          >
+            An AI-native website growth partner
+          </h2>
+          <p class="mt-5 max-w-[62ch] text-prose">
+            We are website growth partners for 100+ DTC brands across the globe:
+            Durex, Tanishq, Bombay Shaving Company, Tata and Essor Group among
+            them. We're scaling to 500 clients, which means building delivery
+            infrastructure that holds up at that volume.
+          </p>
+          <p class="mt-[14px] max-w-[62ch] text-prose">
+            This role is a big part of how that gets built.
+          </p>
+          <p class="mt-[14px] max-w-[62ch] text-prose">
+            You'll also be working with Troopod's proprietary ecommerce-tuned AI
+            agents, which take on a lot of the dev and QA volume work. That's
+            what makes it possible for one person to own multiple projects in
+            parallel, end to end.
+          </p>
+
+          <div
+            class="grid grid-cols-2 gap-[clamp(26px,4vw,56px)] mt-11 max-[820px]:grid-cols-1 max-[820px]:gap-[34px]"
+          >
+            <div>
+              <h3
+                class="text-[13px] font-mono font-medium tracking-[0.15em] leading-[1.05] uppercase text-mute mb-4"
+              >
+                What you'll own
+              </h3>
+              <ul class="list-none m-0 p-0">
+                <li
+                  class="relative pl-6 mb-[13px] text-lede text-[15.5px] before:content-[''] before:absolute before:left-0 before:top-[0.62em] before:w-[9px] before:h-[2px] before:bg-purple-lt"
+                >
+                  <strong class="text-paper font-bold"
+                    >Client projects end to end.</strong
+                  >
+                  Spec, build, QA, deploy, handoff. One person accountable from
+                  brief to live site.
+                </li>
+                <li
+                  class="relative pl-6 mb-[13px] text-lede text-[15.5px] before:content-[''] before:absolute before:left-0 before:top-[0.62em] before:w-[9px] before:h-[2px] before:bg-purple-lt"
+                >
+                  <strong class="text-paper font-bold"
+                    >The spec before the code.</strong
+                  >
+                  Precise enough that an agent can build from it and you can
+                  verify against it.
+                </li>
+                <li
+                  class="relative pl-6 mb-[13px] text-lede text-[15.5px] before:content-[''] before:absolute before:left-0 before:top-[0.62em] before:w-[9px] before:h-[2px] before:bg-purple-lt"
+                >
+                  <strong class="text-paper font-bold"
+                    >Production Shopify and frontend code</strong
+                  >, daily.
+                </li>
+                <li
+                  class="relative pl-6 mb-[13px] text-lede text-[15.5px] before:content-[''] before:absolute before:left-0 before:top-[0.62em] before:w-[9px] before:h-[2px] before:bg-purple-lt"
+                >
+                  <strong class="text-paper font-bold"
+                    >The AI workflow itself.</strong
+                  >
+                  What gets delegated, what context agents need, where they
+                  break. Every project should make the next one faster.
+                </li>
+                <li
+                  class="relative pl-6 mb-[13px] text-lede text-[15.5px] before:content-[''] before:absolute before:left-0 before:top-[0.62em] before:w-[9px] before:h-[2px] before:bg-purple-lt"
+                >
+                  <strong class="text-paper font-bold"
+                    >Your own QA and deployment.</strong
+                  >
+                  Nobody downstream is catching your misses.
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3
+                class="text-[13px] font-mono font-medium tracking-[0.15em] leading-[1.05] uppercase text-mute mb-4"
+              >
+                What we're looking for
+              </h3>
+              <ul class="list-none m-0 p-0">
+                <li
+                  class="relative pl-6 mb-[13px] text-lede text-[15.5px] before:content-[''] before:absolute before:left-0 before:top-[0.62em] before:w-[9px] before:h-[2px] before:bg-purple-lt"
+                >
+                  <strong class="text-paper font-bold"
+                    >Portfolio over years.</strong
+                  >
+                  Show us live builds you shipped yourself.
+                </li>
+                <li
+                  class="relative pl-6 mb-[13px] text-lede text-[15.5px] before:content-[''] before:absolute before:left-0 before:top-[0.62em] before:w-[9px] before:h-[2px] before:bg-purple-lt"
+                >
+                  <strong class="text-paper font-bold"
+                    >You write production frontend daily.</strong
+                  >
+                  HTML, CSS, JavaScript, Liquid. Not reviewing it. Writing it.
+                </li>
+                <li
+                  class="relative pl-6 mb-[13px] text-lede text-[15.5px] before:content-[''] before:absolute before:left-0 before:top-[0.62em] before:w-[9px] before:h-[2px] before:bg-purple-lt"
+                >
+                  <strong class="text-paper font-bold"
+                    >Deep Shopify knowledge.</strong
+                  >
+                  Sections, metafields, APIs, integrations, checkout logic.
+                </li>
+                <li
+                  class="relative pl-6 mb-[13px] text-lede text-[15.5px] before:content-[''] before:absolute before:left-0 before:top-[0.62em] before:w-[9px] before:h-[2px] before:bg-purple-lt"
+                >
+                  <strong class="text-paper font-bold"
+                    >You build with AI seriously.</strong
+                  >
+                  Agentic tools, not autocomplete. You know where they break and
+                  how you catch it.
+                </li>
+                <li
+                  class="relative pl-6 mb-[13px] text-lede text-[15.5px] before:content-[''] before:absolute before:left-0 before:top-[0.62em] before:w-[9px] before:h-[2px] before:bg-purple-lt"
+                >
+                  <strong class="text-paper font-bold">Rapid pace.</strong>
+                  Multi-client, tight turnarounds. It's a different job from
+                  product work.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TURN -->
+      <div
+        class="bg-[image:linear-gradient(115deg,rgba(75,27,150,0.42)_0%,rgba(107,56,251,0.16)_62%,transparent_100%)] border-y border-line py-[clamp(44px,6vw,74px)]"
+      >
+        <div
+          class="mx-auto max-w-page px-(--pad) rv opacity-0 translate-y-[14px] transition-[opacity,translate] duration-600 ease-[ease] [&.in]:opacity-100 [&.in]:translate-y-0 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none"
+        >
+          <p
+            class="text-[clamp(19px,2.7vw,30px)] font-bold tracking-[-0.02em] leading-[1.28] max-w-[20ch]"
+          >
+            So we start with a build,<b class="text-purple-lt font-bold">
+              not a CV screen.</b
+            >
+          </p>
+        </div>
+      </div>
+
+      <!-- ASSIGNMENT -->
+      <div class="bg-ink text-paper">
+        <div class="mx-auto max-w-page px-(--pad)">
+          <section
+            class="rv opacity-0 translate-y-[14px] transition-[opacity,translate] duration-600 ease-[ease] [&.in]:opacity-100 [&.in]:translate-y-0 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none py-[clamp(40px,5.6vw,68px)] border-t border-line first:border-t-0 first:pt-[clamp(52px,7vw,88px)]"
+          >
+            <p
+              class="font-mono text-[11px] font-medium tracking-[0.18em] uppercase text-purple-lt"
+            >
+              The assignment
+            </p>
+            <h2
+              class="text-[clamp(23px,3.2vw,33px)] font-extrabold tracking-[-0.028em] leading-[1.05] mt-3"
+            >
+              Take a prototype homepage live on Shopify
+            </h2>
+            <p class="text-prose max-w-[62ch] mt-4">
+              The file below,
+              <code
+                class="font-mono text-[0.87em] bg-purple-lt/15 text-purple-hi px-1.5 py-0.5 rounded-[5px] font-medium"
+                >purelane-homepage.html</code
+              >, is a complete homepage for a plant-based homecare brand, built
+              fast as a design prototype. It is not clean code and it was never
+              written with Shopify in mind.
+            </p>
+            <p class="text-prose max-w-[62ch] mt-4">
+              Turn it into production sections a merchant's marketing team can
+              run without a developer.
+            </p>
+            <div
+              class="mt-7 flex items-center justify-between gap-[18px] flex-wrap border border-line rounded-xl bg-ink-2 px-5 py-[18px] max-[560px]:flex-col max-[560px]:items-stretch max-[560px]:gap-[14px]"
+            >
+              <div class="flex flex-col gap-[3px] min-w-0">
+                <span
+                  class="font-mono text-[14px] font-medium text-paper break-all max-[360px]:text-[13px]"
+                  >purelane-homepage.html</span
+                >
+                <span
+                  class="font-mono text-[11.5px] tracking-[0.06em] text-mute"
+                  >148 KB &middot; single file, no dependencies</span
+                >
+              </div>
+              <button
+                class="cursor-pointer flex-none min-h-12 font-sans text-[14px] font-bold tracking-[-0.01em] text-white px-[22px] py-3 rounded-[9px] bg-[image:linear-gradient(122deg,var(--color-deep)_0%,var(--color-purple)_100%)] transition-[filter,transform] duration-[180ms] ease-[ease] hover:brightness-[1.14] active:translate-y-px disabled:opacity-55 disabled:cursor-default motion-reduce:transition-none max-[560px]:w-full focus-visible:outline-2 focus-visible:outline-purple-lt focus-visible:outline-offset-[3px] focus-visible:rounded-[3px]"
+                id="dlBtn"
+                type="button"
+              >
+                Download the file
+              </button>
+            </div>
+            <noscript
+              ><p class="mt-[14px] text-[14px] text-mute">
+                Enable JavaScript to download the file, or reply to the email
+                and we'll send it across.
+              </p></noscript
+            >
+          </section>
+
+          <section
+            class="rv opacity-0 translate-y-[14px] transition-[opacity,translate] duration-600 ease-[ease] [&.in]:opacity-100 [&.in]:translate-y-0 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none py-[clamp(40px,5.6vw,68px)] border-t border-line first:border-t-0 first:pt-[clamp(52px,7vw,88px)]"
+          >
+            <p
+              class="font-mono text-[11px] font-medium tracking-[0.18em] uppercase text-purple-lt"
+            >
+              Scope
+            </p>
+            <h2
+              class="text-[clamp(23px,3.2vw,33px)] font-extrabold tracking-[-0.028em] leading-[1.05] mt-3"
+            >
+              Build these five sections
+            </h2>
+            <div
+              class="mt-8 border border-line rounded-[14px] overflow-hidden bg-ink-2"
+            >
+              <div
+                class="flex items-center gap-[9px] px-[18px] py-[13px] bg-ink-3 border-b border-line font-mono text-[11px] tracking-[0.13em] uppercase text-mute"
+              >
+                <b class="block w-[7px] h-[7px] rounded-full bg-teal"></b
+                >Template sections
+              </div>
+              <div
+                class="flex items-center gap-4 px-[18px] py-4 border-t border-line first-of-type:border-t-0 max-[640px]:flex-wrap max-[640px]:gap-[9px]"
+              >
+                <span
+                  class="flex-none w-[13px] text-grip leading-none text-[13px] tracking-[1px]"
+                  >⠿</span
+                ><span
+                  class="flex-none font-mono text-[12px] font-bold text-purple-lt min-w-[22px]"
+                  >01</span
+                ><span
+                  class="font-bold text-[15px] tracking-[-0.01em] text-paper"
+                  >Hero</span
+                ><span
+                  class="font-mono text-[12px] text-mute ml-auto whitespace-nowrap max-[640px]:ml-0 max-[640px]:basis-full max-[640px]:pl-[35px]"
+                  >section.hero</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-4 px-[18px] py-4 border-t border-line first-of-type:border-t-0 max-[640px]:flex-wrap max-[640px]:gap-[9px]"
+              >
+                <span
+                  class="flex-none w-[13px] text-grip leading-none text-[13px] tracking-[1px]"
+                  >⠿</span
+                ><span
+                  class="flex-none font-mono text-[12px] font-bold text-purple-lt min-w-[22px]"
+                  >02</span
+                ><span
+                  class="font-bold text-[15px] tracking-[-0.01em] text-paper"
+                  >Shop / product grid</span
+                ><span
+                  class="font-mono text-[12px] text-mute ml-auto whitespace-nowrap max-[640px]:ml-0 max-[640px]:basis-full max-[640px]:pl-[35px]"
+                  >#shop</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-4 px-[18px] py-4 border-t border-line first-of-type:border-t-0 max-[640px]:flex-wrap max-[640px]:gap-[9px]"
+              >
+                <span
+                  class="flex-none w-[13px] text-grip leading-none text-[13px] tracking-[1px]"
+                  >⠿</span
+                ><span
+                  class="flex-none font-mono text-[12px] font-bold text-purple-lt min-w-[22px]"
+                  >03</span
+                ><span
+                  class="font-bold text-[15px] tracking-[-0.01em] text-paper"
+                  >Best-selling combos</span
+                ><span
+                  class="font-mono text-[12px] text-mute ml-auto whitespace-nowrap max-[640px]:ml-0 max-[640px]:basis-full max-[640px]:pl-[35px]"
+                  >#combos</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-4 px-[18px] py-4 border-t border-line first-of-type:border-t-0 max-[640px]:flex-wrap max-[640px]:gap-[9px]"
+              >
+                <span
+                  class="flex-none w-[13px] text-grip leading-none text-[13px] tracking-[1px]"
+                  >⠿</span
+                ><span
+                  class="flex-none font-mono text-[12px] font-bold text-purple-lt min-w-[22px]"
+                  >04</span
+                ><span
+                  class="font-bold text-[15px] tracking-[-0.01em] text-paper"
+                  >Bundles</span
+                ><span
+                  class="font-mono text-[12px] text-mute ml-auto whitespace-nowrap max-[640px]:ml-0 max-[640px]:basis-full max-[640px]:pl-[35px]"
+                  >#bundles</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-4 px-[18px] py-4 border-t border-line first-of-type:border-t-0 max-[640px]:flex-wrap max-[640px]:gap-[9px]"
+              >
+                <span
+                  class="flex-none w-[13px] text-grip leading-none text-[13px] tracking-[1px]"
+                  >⠿</span
+                ><span
+                  class="flex-none font-mono text-[12px] font-bold text-purple-lt min-w-[22px]"
+                  >05</span
+                ><span
+                  class="font-bold text-[15px] tracking-[-0.01em] text-paper"
+                  >Reviews rail</span
+                ><span
+                  class="font-mono text-[12px] text-mute ml-auto whitespace-nowrap max-[640px]:ml-0 max-[640px]:basis-full max-[640px]:pl-[35px]"
+                  >#reviews</span
+                >
+              </div>
+              <div
+                class="px-[18px] py-[13px] border-t border-dashed border-line font-mono text-[11.5px] text-mute bg-white/[0.025]"
+              >
+                + Everything else in the file is bonus. Get these five right
+                first.
+              </div>
+            </div>
+          </section>
+
+          <section
+            class="rv opacity-0 translate-y-[14px] transition-[opacity,translate] duration-600 ease-[ease] [&.in]:opacity-100 [&.in]:translate-y-0 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none py-[clamp(40px,5.6vw,68px)] border-t border-line first:border-t-0 first:pt-[clamp(52px,7vw,88px)]"
+          >
+            <p
+              class="font-mono text-[11px] font-medium tracking-[0.18em] uppercase text-purple-lt"
+            >
+              Setup
+            </p>
+            <h2
+              class="text-[clamp(23px,3.2vw,33px)] font-extrabold tracking-[-0.028em] leading-[1.05] mt-3"
+            >
+              Your own store
+            </h2>
+            <p class="text-prose max-w-[62ch] mt-4">
+              A Shopify Partner account and a development store, both free,
+              running a clean install of Dawn. Dawn is Shopify's free default
+              theme, the one new stores start on. Build on stock Dawn rather
+              than a premium theme, so we're looking at your work and not
+              somebody else's section framework.
+            </p>
+            <p class="text-prose max-w-[62ch] mt-4">
+              Seed the store with at least eight products that suit the brand,
+              including one sold out, one with no image, and one with a very
+              long title.
+            </p>
+          </section>
+
+          <section
+            class="rv opacity-0 translate-y-[14px] transition-[opacity,translate] duration-600 ease-[ease] [&.in]:opacity-100 [&.in]:translate-y-0 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none py-[clamp(40px,5.6vw,68px)] border-t border-line first:border-t-0 first:pt-[clamp(52px,7vw,88px)]"
+          >
+            <p
+              class="font-mono text-[11px] font-medium tracking-[0.18em] uppercase text-purple-lt"
+            >
+              The bar
+            </p>
+            <h2
+              class="text-[clamp(23px,3.2vw,33px)] font-extrabold tracking-[-0.028em] leading-[1.05] mt-3"
+            >
+              What we're looking at
+            </h2>
+            <div
+              class="grid grid-cols-2 gap-px mt-[30px] bg-line border border-line rounded-xl overflow-hidden max-[700px]:grid-cols-1"
+            >
+              <div class="bg-ink-2 p-5 max-[560px]:p-[18px]">
+                <h3
+                  class="mb-[7px] text-[14.5px] font-extrabold tracking-[-0.01em] leading-[1.05] text-paper"
+                >
+                  Pixel-accurate
+                </h3>
+                <p class="m-0 text-[14px] leading-[1.55] text-cell">
+                  Match the file exactly: layout, spacing, type, colour and
+                  behaviour, at every width from 375px up. This is a build, not
+                  a redesign.
+                </p>
+              </div>
+              <div class="bg-ink-2 p-5 max-[560px]:p-[18px]">
+                <h3
+                  class="mb-[7px] text-[14.5px] font-extrabold tracking-[-0.01em] leading-[1.05] text-paper"
+                >
+                  Merchant-editable
+                </h3>
+                <p class="m-0 text-[14px] leading-[1.55] text-cell">
+                  Nothing hardcoded that a marketing team would want to change.
+                </p>
+              </div>
+              <div class="bg-ink-2 p-5 max-[560px]:p-[18px]">
+                <h3
+                  class="mb-[7px] text-[14.5px] font-extrabold tracking-[-0.01em] leading-[1.05] text-paper"
+                >
+                  Real Shopify data
+                </h3>
+                <p class="m-0 text-[14px] leading-[1.55] text-cell">
+                  Products, prices, and content come from the platform, not your
+                  Liquid. Where a native field doesn't exist, solve it properly.
+                </p>
+              </div>
+              <div class="bg-ink-2 p-5 max-[560px]:p-[18px]">
+                <h3
+                  class="mb-[7px] text-[14.5px] font-extrabold tracking-[-0.01em] leading-[1.05] text-paper"
+                >
+                  Reusable
+                </h3>
+                <p class="m-0 text-[14px] leading-[1.55] text-cell">
+                  Several sections render similar cards. Build accordingly.
+                </p>
+              </div>
+              <div class="bg-ink-2 p-5 max-[560px]:p-[18px]">
+                <h3
+                  class="mb-[7px] text-[14.5px] font-extrabold tracking-[-0.01em] leading-[1.05] text-paper"
+                >
+                  Survives the theme editor
+                </h3>
+                <p class="m-0 text-[14px] leading-[1.55] text-cell">
+                  Adding, removing, reordering, and reconfiguring should never
+                  break anything, including the animations.
+                </p>
+              </div>
+              <div class="bg-ink-2 p-5 max-[560px]:p-[18px]">
+                <h3
+                  class="mb-[7px] text-[14.5px] font-extrabold tracking-[-0.01em] leading-[1.05] text-paper"
+                >
+                  Fast
+                </h3>
+                <p class="m-0 text-[14px] leading-[1.55] text-cell">
+                  Core Web Vitals are what we get paid to move. Treat
+                  performance as a requirement, not a cleanup task.
+                </p>
+              </div>
+              <div class="bg-ink-2 p-5 max-[560px]:p-[18px]">
+                <h3
+                  class="mb-[7px] text-[14.5px] font-extrabold tracking-[-0.01em] leading-[1.05] text-paper"
+                >
+                  Accessible
+                </h3>
+                <p class="m-0 text-[14px] leading-[1.55] text-cell">
+                  Keyboard, focus states, contrast, reduced motion.
+                </p>
+              </div>
+              <div class="bg-ink-2 p-5 max-[560px]:p-[18px]">
+                <h3
+                  class="mb-[7px] text-[14.5px] font-extrabold tracking-[-0.01em] leading-[1.05] text-paper"
+                >
+                  Clean and reviewable
+                </h3>
+                <p class="m-0 text-[14px] leading-[1.55] text-cell">
+                  Code and commit history both.
+                </p>
+              </div>
+            </div>
+            <p class="text-prose max-w-[62ch] mt-[26px]">
+              <strong class="text-paper font-bold"
+                >The design is the spec. The code is not.</strong
+              >
+              Reproduce the visual output exactly. But where the underlying HTML
+              or CSS is wrong for production, semantics, accessibility,
+              performance, breakpoint logic, fix it and tell us what you
+              changed. Rebuilding it to look how you'd have designed it is an
+              automatic no.
+            </p>
+            <p class="text-prose max-w-[62ch] mt-4">
+              Use AI however you normally would. We build with agents here.
+            </p>
+          </section>
+
+          <section
+            class="rv opacity-0 translate-y-[14px] transition-[opacity,translate] duration-600 ease-[ease] [&.in]:opacity-100 [&.in]:translate-y-0 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none py-[clamp(40px,5.6vw,68px)] border-t border-line first:border-t-0 first:pt-[clamp(52px,7vw,88px)]"
+          >
+            <p
+              class="font-mono text-[11px] font-medium tracking-[0.18em] uppercase text-purple-lt"
+            >
+              Deliverables
+            </p>
+            <h2
+              class="text-[clamp(23px,3.2vw,33px)] font-extrabold tracking-[-0.028em] leading-[1.05] mt-3"
+            >
+              Send us
+            </h2>
+            <ol class="list-none [counter-reset:d] mt-[26px] p-0">
+              <li
+                class="[counter-increment:d] relative pl-10 mb-[15px] text-lede text-[15.5px] before:content-[counter(d,decimal-leading-zero)] before:absolute before:left-0 before:top-[0.08em] before:font-mono before:text-[12px] before:font-bold before:text-purple-lt max-[560px]:pl-[34px]"
+              >
+                <strong class="text-paper font-bold"
+                  >Dev store URL and password</strong
+                >
+              </li>
+              <li
+                class="[counter-increment:d] relative pl-10 mb-[15px] text-lede text-[15.5px] before:content-[counter(d,decimal-leading-zero)] before:absolute before:left-0 before:top-[0.08em] before:font-mono before:text-[12px] before:font-bold before:text-purple-lt max-[560px]:pl-[34px]"
+              >
+                <strong class="text-paper font-bold">GitHub repo</strong>,
+                commit history intact
+              </li>
+              <li
+                class="[counter-increment:d] relative pl-10 mb-[15px] text-lede text-[15.5px] before:content-[counter(d,decimal-leading-zero)] before:absolute before:left-0 before:top-[0.08em] before:font-mono before:text-[12px] before:font-bold before:text-purple-lt max-[560px]:pl-[34px]"
+              >
+                <strong class="text-paper font-bold"
+                  >Any metafield or metaobject definitions</strong
+                >
+                you created
+              </li>
+              <li
+                class="[counter-increment:d] relative pl-10 mb-[15px] text-lede text-[15.5px] before:content-[counter(d,decimal-leading-zero)] before:absolute before:left-0 before:top-[0.08em] before:font-mono before:text-[12px] before:font-bold before:text-purple-lt max-[560px]:pl-[34px]"
+              >
+                <strong class="text-paper font-bold"
+                  >Short notes on the build.</strong
+                >
+                What you'd flag about the original file, what you changed in the
+                code and why, what you'd do with more time
+              </li>
+              <li
+                class="[counter-increment:d] relative pl-10 mb-[15px] text-lede text-[15.5px] before:content-[counter(d,decimal-leading-zero)] before:absolute before:left-0 before:top-[0.08em] before:font-mono before:text-[12px] before:font-bold before:text-purple-lt max-[560px]:pl-[34px]"
+              >
+                <strong class="text-paper font-bold"
+                  >Short notes on your AI workflow.</strong
+                >
+                What you delegated, where it failed you, what you'd systematise
+                if you had to do twenty more of these
+              </li>
+            </ol>
+
+            <p class="text-prose max-w-[62ch] mt-[26px]">
+              Send everything to
+              <a
+                class="text-purple-lt underline underline-offset-[3px] decoration-1 font-semibold hover:text-purple-hi focus-visible:outline-2 focus-visible:outline-purple-lt focus-visible:outline-offset-[3px] focus-visible:rounded-[3px]"
+                href="mailto:nj@troopod.io?subject=AI%20Product%20Engineer%20Assignment%20-%20"
+                >nj@troopod.io</a
+              >, with the subject line
+              <code
+                class="font-mono text-[0.87em] bg-purple-lt/15 text-purple-hi px-1.5 py-0.5 rounded-[5px] font-medium"
+                >AI Product Engineer Assignment - Your Name</code
+              >.
+            </p>
+
+            <div
+              class="mt-[30px] rounded-[14px] p-[clamp(22px,3.4vw,32px)] bg-[image:linear-gradient(122deg,var(--color-deep)_0%,var(--color-purple)_92%)] text-white max-[560px]:px-5 max-[560px]:py-[22px]"
+            >
+              <p
+                class="font-mono text-[11px] font-medium tracking-[0.18em] uppercase text-white/[0.72]"
+              >
+                Deadline
+              </p>
+              <strong
+                class="block text-[clamp(21px,3vw,28px)] font-extrabold tracking-[-0.02em] mt-[9px] mb-3"
+                >2 days from the email that brought you here</strong
+              >
+              <p class="text-white/90 max-w-[58ch] m-0 text-[15px]">
+                We don't expect all five finished. We're reading what you chose
+                to do properly and what you chose to cut. Send what you have and
+                be straight with us about the gaps.
+              </p>
+            </div>
+
+            <p class="text-prose max-w-[62ch] mt-4">
+              We review every submission. Shortlisted candidates go through to a
+              technical interview round.
+            </p>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-ink py-[clamp(40px,5vw,64px)] text-center">
+      <div class="mx-auto max-w-page px-(--pad)">
+        <span
+          class="inline-flex items-center gap-[10px] font-extrabold tracking-[-0.02em] text-[17px] no-underline min-h-11 justify-center mb-1"
+          >Troopod</span
+        >
+        <p class="text-mute text-[14.5px] m-0">
+          For any questions, email
+          <a
+            class="text-purple-lt font-semibold inline-flex items-center min-h-11 px-1 focus-visible:outline-2 focus-visible:outline-purple-lt focus-visible:outline-offset-[3px] focus-visible:rounded-[3px]"
+            href="mailto:nj@troopod.io"
+            >nj@troopod.io</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var btn = document.getElementById("dlBtn");
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          try {
+            var b64 = document.getElementById("fileData").textContent.trim();
+            var bin = atob(b64);
+            var buf = new Uint8Array(bin.length);
+            for (var i = 0; i < bin.length; i++) buf[i] = bin.charCodeAt(i);
+            var url = URL.createObjectURL(
+              new Blob([buf], { type: "text/html" }),
+            );
+            var a = document.createElement("a");
+            a.href = url;
+            a.download = "purelane-homepage.html";
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(function () {
+              URL.revokeObjectURL(url);
+            }, 4000);
+            btn.textContent = "Downloaded";
+            setTimeout(function () {
+              btn.textContent = "Download the file";
+            }, 2600);
+          } catch (e) {
+            btn.textContent = "Download failed, email us";
+            btn.disabled = true;
+          }
+        });
+      })();
+      (function () {
+        var els = document.querySelectorAll(".rv");
+        if (
+          !("IntersectionObserver" in window) ||
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ) {
+          els.forEach(function (el) {
+            el.classList.add("in");
+          });
+          return;
+        }
+        var io = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (e) {
+              if (e.isIntersecting) {
+                e.target.classList.add("in");
+                io.unobserve(e.target);
+              }
+            });
+          },
+          { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
+        );
+        els.forEach(function (el) {
+          io.observe(el);
+        });
+      })();
+    </script>
+  </body>
+</html>
